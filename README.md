@@ -10,7 +10,40 @@
 
 ## About Compress
 
-Compress is a free, open-source Android app that makes phone videos smaller without a difference you can see. Quality levels or a size to fit, HEVC, H.264 and AV1, screen off. No adverts, no uploads.
+Compress makes the videos on your phone smaller without a difference you can see, at the full picture size, and carries on with the screen off.
+
+### Smaller files
+
+- **Four quality levels:** Visually identical, High, Balanced and Small, each showing the size to expect.
+- **Fit a size:** WhatsApp, Discord, Gmail or a size of your own, with a second try if the first lands over.
+- **The full picture:** Original resolution kept by default, or anything from 2160p down to 240p.
+- **Three formats:** HEVC, H.264 and, where the phone can write it, AV1.
+
+### Engines
+
+- **Two engines:** Fast, on the phone's video chip, and Max quality, using the x264 and x265 encoders.
+- **Screen off, app closed:** It keeps going in the background and tells you when it is done.
+- **Skips what will not shrink:** A video that would get bigger is left alone.
+
+### Batches and control
+
+- **Batches of up to 50:** Each video can have its own quality and options, and you can save the settings you use as named presets.
+- **Five-second samples:** Try a setting on a short sample before you commit the whole video.
+- **Pause, resume and retry:** Pause the queue, cancel a job, retry one that failed or move a video to the front.
+- **Preview and compare:** Play the result, compare it with the original side by side, and trim to the exact moment.
+
+### Editing
+
+- **Trim, crop and turn:** Cut the ends off, crop the picture, rotate or flip it, and change the speed.
+- **Join, GIF and audio:** Join clips into one, make a GIF, or keep just the sound as M4A or WAV. MOV is there alongside MP4.
+- **Dates, places and HDR:** Keep the date and details, take the location out, keep or convert HDR.
+
+### Your originals
+
+- **Compare:** Original and compressed side by side.
+- **Kept unless you say:** Every saved copy is checked before Compress offers to put the original in the bin, and only smaller copies are offered as replacements.
+- **Automation:** Compress new videos for you, overnight if you like.
+- **Your look:** Green, Graphite or Light themes, a dashboard of what you have saved, and a folder or SD card of your choice for the copies.
 
 ## Download the Compress APK
 
