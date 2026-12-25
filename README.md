@@ -44,6 +44,7 @@ Compress makes the videos on your phone smaller without a difference you can see
 - **Kept unless you say:** Every saved copy is checked before Compress offers to put the original in the bin, and only smaller copies are offered as replacements.
 - **Automation:** Compress new videos for you, overnight if you like.
 - **Your look:** Green, Graphite or Light themes, a dashboard of what you have saved, and a folder or SD card of your choice for the copies.
+- **Eight languages:** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese. It follows your phone, or pick one in Settings > Language.
 
 ## Download the Compress APK
 
